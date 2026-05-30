@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Operations Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Cloud Operations Dashboard</h1>
+            <p>Application Monitoring & Deployment Status</p>
+        </header>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Application Status</h3>
+                <p>Running</p>
+            </div>
+
+            <div class="card">
+                <h3>System Health</h3>
+                <p>Operational</p>
+            </div>
+
+            <div class="card">
+                <h3>Deployment</h3>
+                <p>Latest Version Active</p>
+            </div>
+
+        </div>
+
+        <div class="health-section">
+
+            <button onclick="checkHealth()">
+                Check Health Status
+            </button>
+
+            <div id="status">
+                Click the button to verify service health.
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
